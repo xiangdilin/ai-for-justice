@@ -9,7 +9,7 @@ How much does the way we summarize a court opinion affect what a model learns ab
 | Research stage | Authors | Materials |
 | --- | --- | --- |
 | 2024 UCLA REU | Anshuman Singh, Dakota Xiangdi Lin, Shreya Balaji, Kyle Torres | [Final report](reports/reu_2024.pdf) · [Team code](reu_2024/) |
-| Follow-up study | Anshuman Singh, Dakota Xiangdi Lin | [Revised report](reports/analyzing_exonerations.pdf) · [Follow-up code](follow_up/) |
+| Follow-up study | Anshuman Singh| [Revised report](reports/analyzing_exonerations.pdf) · [Follow-up code](follow_up/) |
 
 ## 2024 REU · The team project
 
